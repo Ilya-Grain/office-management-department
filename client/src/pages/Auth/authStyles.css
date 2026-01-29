@@ -1,0 +1,43 @@
+/* Кастомные стили для дополнения Bootstrap */
+.auth-container {
+  min-height: 100vh;
+  min-width: 100vw;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(to right, #44a6c4 0%, #3c1b7a 100%);
+}
+
+.auth-form-wrapper {
+  background: white;
+  padding: 2rem;
+  border-radius: 0.5rem;
+  box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15);
+  width: 100%;
+  max-width: 400px;
+}
+
+/* Градиент для кнопки */
+.btn-primary {
+  background: linear-gradient(to right, #44a6c4 0%, #3c1b7a 100%);
+  border: none;
+  transition: all 0.5s;
+}
+
+.btn-primary:hover {
+  background: linear-gradient(to left, #44a6c4 0%, #3c1b7a 100%);
+}
+.btn-primary:active{
+  transform: scale(0.96) translateY(2px);  
+}
+
+/* Стили для ссылки "Забыли пароль" */
+a[href="#forgot-password"] {
+  color: #6c757d;
+  transition: color 0.3s;
+}
+
+a[href="#forgot-password"]:hover {
+  color: #3c1b7a;
+  text-decoration: none;
+}

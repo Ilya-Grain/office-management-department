@@ -1,0 +1,230 @@
+.header{
+  background: linear-gradient(to right, #4e71d1 35%, #efdaf3 80%);   
+  color:white;   
+}
+
+.header-link {
+  position: relative;
+  color: #fff !important;
+  font-weight: 500;
+  font-family: 'Poppins', sans-serif;
+  text-decoration: none;
+  margin: 0 12px;
+  padding-bottom: 0;
+  transition: color 0.3s ease-in-out;
+}
+
+.header-link::after {
+  content: '';
+  position: absolute;
+  bottom: 0.2rem;
+  left: 0;
+  height: 2px;
+  width: 100%;
+  background: linear-gradient(to right, #ef9fff  30%, #58ebe3 80%);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.3s ease-in-out;
+}
+
+.header-link:hover:not(.show){
+  /* color: #58ebe4 !important; Цвет текста при ховере */
+  background: linear-gradient(to right,  #a8ffde  50%, #ffffff 70%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.header-link:hover:not(.show)::after {
+  transform: scaleX(1);
+}
+
+.custom-dropdown > .nav-link{
+  background: #ffffff;
+   color: white !important;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;  
+  transition: all 0.3s ease-in-out;
+}
+
+.custom-dropdown > .nav-link:focus,
+.custom-dropdown > .nav-link:hover {
+   background: linear-gradient(to right,  #a8ffde  50%, #ffffff 70%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;  
+}
+
+.custom-dropdown .dropdown-menu {
+  min-width: auto;
+  width: max-content;
+  padding: 0.1rem 0.35rem;
+  background-color: #ffffff;
+  border: solid #686fd8 1px;  
+  margin-top: 0.2rem; 
+}
+
+/*.custom-dropdown .dropdown-item {
+  position: relative;
+  color: transparent; 
+  background: linear-gradient(to right, #0e2f8b, #3b7ddb);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  z-index: 0;  
+}
+.custom-dropdown .dropdown-item::before {
+  content: "";
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background-color: transparent;
+  border-radius: 4px;
+  transition: background-color 0.3s ease;
+  z-index: -1;
+} 
+ .custom-dropdown .dropdown-item:hover::before{
+  background-color: rgba(75, 75, 75, 0.199);   
+} */
+
+.dropdown-item-custom{
+  position: relative;
+  display: block  
+}
+.dropdown-item-custom::after {   
+  content: '';
+  position: absolute;
+  bottom: 0.2rem;
+  left: 50%;
+  height: 2px;
+  width: 80%;   
+  background: linear-gradient(to right, #ef9fff  30%, #58ebe3 80%);
+  transform:   translateX(-50%) scaleX(0);
+  transform-origin: center;
+  transition: transform 0.3s ease-in-out;  
+}
+
+.dropdown-item-custom:hover,
+.dropdown-item-custom:focus {
+  color: #6333bd !important; 
+  background-color: transparent !important; 
+  
+}
+
+.dropdown-item-custom:hover:after{
+  transform: translateX(-50%) scaleX(1);
+  
+}
+
+
+.card-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px; /* отступы между карточками */
+  align-items: center; /* центрируем по горизонтали */
+}
+
+.card-text{
+  max-height: 100px; 
+  overflow: scroll;
+}
+
+.document-card {
+  width: 100%; /* фиксированная ширина, можно подстроить */
+  min-height: 180px;/* минимальная высота, можно увеличить, чтобы все равные */ 
+  display: flex;
+  padding: 2px 5px;
+  flex-direction: column;
+  justify-content: space-between; /* чтобы кнопки были внизу */
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+
+/* ==== Modal Custom Styling ==== */
+
+.modal-content {
+  border-radius: 0.75rem;
+  border: none;
+  box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.2);
+}
+
+.modal-header {
+  background: linear-gradient(to right, #4e71d1 35%, #efdaf3 80%);   
+  color: white;
+  border-bottom: none;
+  border-top-left-radius: 0.75rem;
+  border-top-right-radius: 0.75rem;
+}
+
+.modal-title {
+  font-weight: 600;
+  color: #fff;
+}
+
+.modal-body {
+  padding: 2rem;
+  background-color: #ffffff;
+}
+
+/* ==== Form Inputs inside Modal ==== */
+
+.modal-body .form-control,
+.modal-body .form-select {
+  border-radius: 0.5rem;
+  box-shadow: none;
+  border: 1px solid #ced4da;
+  transition: border-color 0.3s ease;
+}
+
+.modal-body .form-control:focus,
+.modal-body .form-select:focus {
+  border-color: #3c1b7a;
+  box-shadow: 0 0 0 0.2rem rgba(68, 166, 196, 0.25);
+}
+
+/* ==== Primary Button Styling ==== */
+
+.modal-body .btn-primary {
+  background: linear-gradient(to right, #44a6c4 0%, #3c1b7a 100%);
+  border: none;
+  transition: all 0.5s ease;
+}
+
+.modal-body .btn-primary:hover {
+  background: linear-gradient(to left, #44a6c4 0%, #3c1b7a 100%);
+}
+
+.modal-body .btn-primary:active {
+  transform: scale(0.96) translateY(2px);
+}
+
+.modal-header.btn-close{
+  filter: invert(1);
+}
+
+.modal-header.btn-close:hover {
+  filter: invert(0.7);
+}
+
+.btn-dark,
+.btn-delete{
+  background: linear-gradient(to right, #ff7f7f 0%, #800000 80%);
+  border-color: #8a1319;
+}
+
+.btn-dark:hover,
+.btn-dark:focus,
+.btn-delete:hover,
+.btn-delete:focus{
+  background: linear-gradient(to left, #ff7f7f 0%, #800000 80%);
+  border-color: #8a1319;
+}
+
+.d-flex{
+  padding: 9px;
+}
+
+

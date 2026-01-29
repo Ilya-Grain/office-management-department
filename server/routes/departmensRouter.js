@@ -1,9 +1,10 @@
-// const Router = require('express')
-// const router = new Router()
+const Router = require('express')
+const departmensController = require('../controllers/departmensController')
+const router = new Router()
 
 
-// router.post('/,')
-// router.get('/',)
-// router.delete('/',)
+router.post('/', departmensController.create)
+router.get('/',departmensController.getAll)
+router.delete('/:id',departmensController.delete)
 
-// module.exports = router
+module.exports = router

@@ -1,10 +1,11 @@
-// const Router = require('express')
-// const router = new Router()
+const Router = require('express')
+const documentsController = require('../controllers/documentsController')
+const router = new Router()
 
 
-// router.post('/,')
-// router.get('/',)
-// router.get('/:id',)
-// router.delete('/',)
+router.post('/', documentsController.create)
+router.get('/',documentsController.getAll)
+router.get('/:id',documentsController.getOne)
+router.delete('/:id',documentsController.delete)
 
-// module.exports = router
+module.exports = router

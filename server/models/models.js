@@ -21,10 +21,8 @@ const Departamens = sequelize.define('departamens',{
 const Documents = sequelize.define('documents',{
    id: {type:DataTypes.INTEGER, primaryKey: true, autoIncrement:true},
    title: {type:DataTypes.STRING, allowNull:false},
-   content: {type:DataTypes.TEXT},
-   created_at: {type:DataTypes.DATE},
-   upadate_at: {type:DataTypes.DATE},
-   status: {type:DataTypes.STRING, allowNull:false},
+   content: {type:DataTypes.TEXT},   
+   status: {type:DataTypes.ENUM('Черновик','Готов','Отклонен'), allowNull:false},
 })
 
 const Document_Types = sequelize.define('document_types',{

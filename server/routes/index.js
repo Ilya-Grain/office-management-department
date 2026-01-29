@@ -9,13 +9,13 @@ const rolesRouter = require('./rolesRouter')
 const typesRouter = require('./typesRouter')
 const usersRouter = require('./usersRouter')
 
-router.use('/users',usersRouter)
-router.use('/roles',rolesRouter)
+router.use('/user',usersRouter)
+router.use('/role',rolesRouter)
 router.use('/departmens',departmensRouter)
 router.use('/documents',documentsRouter)
-router.use('/types',typesRouter)
-router.use('/files',filesRouter)
+router.use('/type',typesRouter)
+router.use('/file',filesRouter)
 router.use('/history',historyRouter)
-router.use('/approvals',approvalsRouter)
+router.use('/approval',approvalsRouter)
 
 module.exports = router
